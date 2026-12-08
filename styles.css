@@ -1,95 +1,52 @@
 
-/* Estilos generales */
-* {
-    box-sizing: border-box;
-}
-
 body {
-    margin: 0;
-    padding: 0;
     font-family: Arial, sans-serif;
-    background-color: #f1f5f9;
-    color: #263238;
-}
-
-/* Encabezado */
-header {
-    background-color: #17324d;
-    color: white;
+    background-color: #f2f2f2;
     text-align: center;
-    padding: 35px 20px;
+    margin: 20px;
 }
 
-header h1 {
-    font-size: 32px;
-    margin-bottom: 10px;
+h1 {
+    color: #222;
 }
 
-header p {
-    font-size: 17px;
-}
-
-/* Galería */
-.galeria {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    max-width: 1100px;
-    margin: 40px auto;
-    padding: 20px;
-}
-
-figure {
-    margin: 0;
-    background-color: white;
+#image {
+    width: 80%;
+    height: 350px;
+    margin: 20px auto;
+    border: 3px solid #333;
     border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    background-color: #ddd;
+    background-image: url("");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+    color: #222;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.gallery img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border: 3px solid #333;
+    border-radius: 10px;
+    cursor: pointer;
     transition: transform 0.3s;
 }
 
-figure:hover {
-    transform: scale(1.03);
-}
-
-figure img {
-    width: 100%;
-    height: 230px;
-    object-fit: cover;
-    display: block;
-}
-
-figcaption {
-    text-align: center;
-    padding: 15px;
-    font-weight: bold;
-    font-size: 17px;
-}
-
-/* Pie de página */
-footer {
-    background-color: #17324d;
-    color: white;
-    text-align: center;
-    padding: 20px;
-    margin-top: 30px;
-}
-
-/* Adaptación a celulares */
-@media (max-width: 700px) {
-    .galeria {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 450px) {
-    .galeria {
-        grid-template-columns: 1fr;
-    }
-}
-
-/* Indicador de enfoque para teclado */
-figure:focus {
-    outline: 4px solid #e67e22;
-    outline-offset: 4px;
+.gallery img:hover {
+    transform: scale(1.08);
+    border-color: #e63946;
 }
